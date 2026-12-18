@@ -1,0 +1,25 @@
+{
+  "reference": "Practica Teutsch, forecast for 1529",
+  "units": "PDF points (1/72 inch), unless named otherwise",
+  "origin": "upper left, y increasing downwards",
+  "page": {"width": 456, "height": 652, "text_left": 53, "text_right": 403, "measure": 350, "start_cursor_y": 61, "target_block_height": 520},
+  "palette": {"paper": "#fffaf0", "ink": "#241c15", "rubric": "#982f21", "title": "#a42c1d", "fine_rule": "#936343"},
+  "fonts": {"body": "HallerSchwabacher-Regular.ttf", "display": "HallerSchwabacher-Bold.ttf", "roman": "EB435.ttf", "head": "EB560.ttf", "roman_bold": "EB620.ttf", "planets": "DejaVuSans.ttf"},
+  "body": {"size": 12.7, "leading": 16.5735, "space_em": 0.246, "min_space_target_em": 0.185, "x_scale_range": [0.954, 1.03], "leading_scale_range": [0.98, 1.092], "dedication_indent_em": 1.22, "automatic_hyphenation": false},
+  "heading": {"first_size_max": 20.6, "following_size_max": 16.2, "measure": 347, "space_em": 0.24, "leading_multiplier": 1.1, "extra_at_page_top": 3, "before_in_text": 19, "after": 12},
+  "initial": {"rows": 3, "inset_em": 3.99, "square": 45.273, "gap": 5.4, "cap_size_fraction": 0.84, "inner_frame_insets": [1.15, 1.68]},
+  "running": {"center_x": 228, "baseline": 39, "size": 10.2, "tracking": 1.48, "folio_size": 13.1, "folio_baseline": 39.25, "folio_tracking": 0.32, "outside_x_even_odd": [57, 399], "inside_star_radius": 5.4, "rule_x": [51, 405], "rules": [[47, 0.57, "ink"], [49, 0.22, "fine_rule"]]},
+  "markers": {"center_x": 41, "above_baseline_em": 0.245, "pilcrow_size": 14, "planet_ink_height": 12.75, "moon_radius": 4.25, "moon_line": 0.86, "full_moon_ray_radii": [5.45, 6.7], "full_moon_ray_width": 0.55, "calendar_paragraph_gap": 4, "planet_paragraph_gap": 6},
+  "title": {
+    "frames_inset_width_color": [[17, 1.05, "ink"], [19.8, 0.4, "ink"], [23.3, 0.65, "rubric"]],
+    "roundel_radii": [8.4, 8.1, 6.9, 6.25],
+    "title_size_baseline": [55, 78],
+    "subtitle_size_baseline": [29.6, 109],
+    "opening_size_baselines": [14.15, [138, 155.1, 172.2]],
+    "woodcut_center_x": 228, "woodcut_approx_y_range": [190, 525],
+    "author_size_baseline": [19.7, 551],
+    "description_size_baselines": [13.6, [573, 589.3]],
+    "year_size_baseline": [16, 618.5], "year_tracking": 1.15
+  },
+  "pdf": {"version": "1.7", "roman_scale": 1.02, "display_ocg": "Schwabacher · ausblenden für Antiqua", "display_on": true, "live_text_occurrences_per_word": 1}
+}

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+sources/
+type/
+specimen.pdf
+opening-proof.pdf
